@@ -1,4 +1,4 @@
-'''def a(a,b):
+def a(a,b):
     return(a*b)
 r=a(4,5)
 print(r)'
@@ -29,7 +29,7 @@ for i in range(a):
     elif i % 3 == 0:
         print("Buzz")
     else:
-        print(i)'''
+        print(i)
 var=int(input("Enter a number: "))
 while var>0:
     var=var - 1
@@ -37,3 +37,4 @@ while var>0:
         continue
     print('\nCurrent variable value: ',var)
 print('\nBye')
+
